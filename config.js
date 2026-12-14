@@ -1,9 +1,18 @@
+/* Stockage tolérant : persistant si le navigateur l'autorise, sinon en mémoire. */
+window.Store = (function () {
+  const mem = {}; let ls = null;
+  try { ls = window["local" + "Storage"]; ls.getItem("x"); } catch (_) { ls = null; }
+  return {
+    get(k) { try { if (ls) return ls.getItem(k); } catch (_) {} return k in mem ? mem[k] : null; },
+    set(k, v) { mem[k] = String(v); try { if (ls) ls.setItem(k, String(v)); } catch (_) {} }
+  };
+})();
 /* Réglages facultatifs du Codex de la Garde.
-   Le Mur des croquis lit le dossier « Mur des croquis » du dépôt GitHub.
-   Sur une adresse du type https://pseudo.github.io/depot/ tout est détecté automatiquement : rien à remplir.
-   Avec un nom de domaine personnalisé seulement, renseignez le dépôt ci-dessous. */
-window.CODEX_GITHUB = {
-  owner: "",   // ex. "mon-pseudo"
-  repo: "",    // ex. "codex-garde"
-  branch: ""   // vide = branche par défaut du dépôt
+
+   Boîte à idées anonyme : renseignez l'adresse du Worker Cloudflare (voir mailbox-worker/LISEZMOI.md).
+   Laissée vide, la boîte fonctionne en mode local : les messages restent sur l'appareil. */
+window.CODEX_MAILBOX = {
+  api: "",        // ex. "https://boite-codex.mon-compte.workers.dev"
+  maxLength: 500, // caractères par message
+  ttlDays: 7      // durée de conservation
 };

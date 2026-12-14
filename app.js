@@ -3,6 +3,8 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const LAWS = window.LAWS, INF = window.INFRACTIONS, DOM = window.DOMAINES;
+  const K = window.Codex = window.Codex || {};
+  K.views = K.views || {};
 
   /* ---------- Helpers ---------- */
   const norm = s => (s || "").toString().normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[’']/g, " ");
@@ -24,6 +26,7 @@
   // Infractions linked to an article
   const INF_BY_ART = {};
   INF.forEach(i => i.refs.forEach(r => (INF_BY_ART[r] = INF_BY_ART[r] || []).push(i)));
+  K.ART = ART; K.INF_BY_ART = INF_BY_ART; K.INF = INF; K.catLabel = catLabel; K.toast = (m) => toast(m);
 
   // Search haystack for infractions
   INF.forEach(i => {
@@ -63,9 +66,13 @@
 
   /* ---------- Theme ---------- */
   const root = document.documentElement;
-  if (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) root.dataset.theme = "dark";
+  let savedTheme = null;
+  try { savedTheme = Store.get("codex.theme"); } catch (_) {}
+  if (savedTheme) root.dataset.theme = savedTheme;
+  else if (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) root.dataset.theme = "dark";
   $("#theme-toggle").addEventListener("click", () => {
     root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    try { Store.set("codex.theme", root.dataset.theme); } catch (_) {}
   });
 
   /* ---------- Barème ---------- */
@@ -120,13 +127,13 @@
       <dl class="facts">
         <div><dt>Catégorie</dt><dd>${catLabel(i.cat)}</dd></div>
         <div><dt>Sanction</dt><dd>${esc(sanctionText(i))}</dd></div>
-        <div><dt>Fondement légal</dt><dd>${esc(i.base)}</dd></div>
+        <div><dt>Fondement légal</dt><dd>${K.linkify ? K.linkify(i.base) : esc(i.base)}</dd></div>
         <div><dt>Procédure</dt><dd>${i.procInfo ? esc(i.procInfo) : i.deferre ? "Arrestation, rétention conservatoire (24 h max) et présentation au magistrat" : i.cat === "contravention" ? "Sanction directe par la Garde : amende OU saisie de biens de valeur équivalente (ni prison ni corvée) ; rétention 24 h en cas de refus ou de contestation" : "Sanction directe par la Garde (formule tri-partite) ; rétention 24 h en cas de refus ou de contestation"}</dd></div>
       </dl>
       ${i.notes && i.notes.length ? `<ul class="notes">${i.notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}
       ${refs.length ? `<div class="refs"><h4>Textes applicables</h4>${refs.map(a => `
         <blockquote class="ref">
-          <a class="ref-title" href="#/recueil/${a.id}">${esc(a.law.doc === "fiche" ? "Fiche de poche" : "Grand Codex")} — ${esc(a.num)} · ${esc(a.titre)}</a>
+          <a class="ref-title" href="#/recueil/${a.law.doc}/${a.id}">${esc(a.law.doc === "fiche" ? "Fiche de poche" : "Grand Codex")} — ${esc(a.num)} · ${esc(a.titre)}</a>
           <p>${esc(artText(a))}</p>
         </blockquote>`).join("")}</div>` : ""}
       <div class="inf-actions">
@@ -152,7 +159,8 @@
   document.addEventListener("keydown", e => {
     if (e.key === "/" && !/input|textarea|select/i.test(document.activeElement.tagName)) {
       e.preventDefault();
-      if (location.hash.startsWith("#/recueil")) $("#q-lois").focus(); else { location.hash = "#/bareme"; $("#q").focus(); }
+      const lib = /^#\/(recueil|biblio)/.test(location.hash) && $("#view-" + location.hash.split("/")[1] + " .lib-q");
+      if (lib) lib.focus(); else { location.hash = "#/bareme"; $("#q").focus(); }
     }
   });
 
@@ -308,71 +316,6 @@
     $("#copy-msg").textContent = ok ? "Copié. Collez-le dans la rubrique « Mesures prises » de votre rapport." : "Copie impossible : sélectionnez le texte manuellement.";
   });
 
-  /* ---------- Recueil ---------- */
-  function renderToc() {
-    const group = doc => LAWS.filter(l => l.doc === doc).map(l => {
-      const subs = l.sections.map((s, k) => s.titre ? `<li><a class="toc-sub" href="#/recueil/${l.id}-s${k}" data-law="${l.id}">${esc(s.titre.replace(/^Titre ([IVX]+) — /, "$1. "))}</a></li>` : "").join("");
-      return `<li><a href="#/recueil/${l.id}" data-law="${l.id}">${esc(l.titre)}</a>${subs ? `<ol class="toc-subs">${subs}</ol>` : ""}</li>`;
-    }).join("");
-    $("#toc").innerHTML = `<p class="toc-label">Grand Codex d'Estemarche</p><ol>${group("codex")}</ol>
-      <p class="toc-label">Fiche de poche du garde</p><ol>${group("fiche")}</ol>`;
-  }
-  function hl(text, tokens) {
-    let h = esc(text);
-    if (!tokens.length) return h;
-    // highlight on accent-insensitive match by building regex from normalized positions
-    const n = norm(text);
-    const marks = [];
-    tokens.forEach(t => { let p = 0; while ((p = n.indexOf(t, p)) >= 0) { marks.push([p, p + t.length]); p += t.length; } });
-    if (!marks.length) return h;
-    marks.sort((a, b) => a[0] - b[0]);
-    let out = "", last = 0;
-    marks.forEach(([s, e]) => { if (s < last) return; out += esc(text.slice(last, s)) + "<mark>" + esc(text.slice(s, e)) + "</mark>"; last = e; });
-    return out + esc(text.slice(last));
-  }
-  function renderLois() {
-    const q = $("#q-lois").value;
-    const tokens = norm(q).split(/\s+/).filter(t => t.length > 1);
-    let count = 0;
-    let lastDoc = null;
-    const html = LAWS.map(law => {
-      const secs = law.sections.map((sec, k) => {
-        const arts = sec.articles.filter(a => {
-          if (!tokens.length) return true;
-          const hay = norm(law.titre + " " + (sec.titre || "") + " " + a.titre + " " + artText(a));
-          return tokens.every(t => hay.includes(t));
-        });
-        count += arts.length;
-        if (!arts.length) return "";
-        let chap = null;
-        return `${sec.titre ? `<h3 class="sec-title" id="sec-${law.id}-s${k}">${esc(sec.titre)}</h3>` : ""}` + arts.map(a => {
-          const chapHTML = a.chap && a.chap !== chap ? `<h4 class="chap-title">${esc(a.chap)}</h4>` : "";
-          chap = a.chap || chap;
-          const linked = INF_BY_ART[a.id] || [];
-          let body = "", inList = false;
-          a.paras.forEach(p => {
-            if (typeof p === "string") { if (inList) { body += "</ul>"; inList = false; } body += `<p>${hl(p, tokens)}</p>`; }
-            else { if (!inList) { body += /^\d+\.\s/.test(p.li) ? `<ul class="numbered">` : "<ul>"; inList = true; } body += `<li>${hl(p.li, tokens)}</li>`; }
-          });
-          if (inList) body += "</ul>";
-          return chapHTML + `<article class="art" id="art-${a.id}">
-            <header><span class="art-num">${esc(a.num)}</span><h4>${hl(a.titre, tokens)}</h4></header>
-            ${body}
-            ${linked.length ? `<div class="linked"><span>Infractions liées</span>${linked.map(i =>
-              `<a class="lk lk-${i.cat}" href="#/bareme/${i.id}">${esc(i.nom)}</a>`).join("")}</div>` : ""}
-          </article>`;
-        }).join("");
-      }).join("");
-      if (!secs) return "";
-      const docHead = law.doc !== lastDoc ? `<p class="doc-label">${law.doc === "fiche" ? "Fiche de poche du garde d'Estemarche" : "Grand Codex d'Estemarche"}</p>` : "";
-      lastDoc = law.doc;
-      return docHead + `<section class="law" id="law-${law.id}"><header class="law-head"><h2>${esc(law.titre)}</h2><p>${esc(law.resume)}</p></header>${secs}</section>`;
-    }).join("");
-    $("#lois").innerHTML = html || `<div class="empty"><p><strong>Aucun article ne contient ces termes.</strong></p><p>Vérifiez l'orthographe ou essayez un synonyme.</p></div>`;
-    $("#lois-count").textContent = tokens.length ? `${count} ${plural(count, "article trouvé", "articles trouvés")}` : "";
-  }
-  $("#q-lois").addEventListener("input", renderLois);
-
   /* ---------- Rapport (modèle du générateur PowerShell) ---------- */
   const rForm = $("#rapport-form");
   const pad = n => String(n).padStart(2, "0");
@@ -426,127 +369,16 @@
   });
   renderReport();
 
-  /* ---------- Mur des croquis (dossier « Mur des croquis » du site) ----------
-     Hébergé sur GitHub Pages : le contenu du dossier est lu en direct via l'API publique GitHub,
-     donc toute image envoyée dans le dépôt apparaît sans script ni index à maintenir.
-     Ailleurs (serveur local) : lecture de la liste du dossier si le serveur l'expose. */
-  const CQ_NAME = "Mur des croquis";
-  const CQ_DIR = CQ_NAME + "/";
-  const IMG_RE = /\.(png|jpe?g|gif|webp|bmp|svg|avif)$/i;
-  const cqTitle = n => n.split("/").pop().replace(/\.[^.]+$/, "").replace(/[_-]+/g, " ").trim();
-  const cqSort = (x, y) => x.group.localeCompare(y.group, "fr") || x.name.localeCompare(y.name, "fr", { numeric: true });
-  let cqItems = [];
-  let cqState = "loading"; // loading | ok | error
-  let cqError = "";
-  // Dépôt GitHub : réglage manuel possible (domaine personnalisé), sinon déduit de l'adresse xxx.github.io/depot/
-  function cqRepo() {
-    const cfg = window.CODEX_GITHUB || {};
-    if (cfg.owner && cfg.repo) return cfg;
-    const m = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i);
-    if (!m) return null;
-    const seg = location.pathname.split("/").filter(Boolean)[0];
-    const repo = seg && !/\.html?$/i.test(seg) ? seg : `${m[1]}.github.io`;
-    return { owner: m[1], repo, branch: cfg.branch };
-  }
-  async function cqFromGitHub(gh) {
-    const api = `https://api.github.com/repos/${gh.owner}/${gh.repo}`;
-    const get = async u => { const r = await fetch(u, { headers: { Accept: "application/vnd.github+json" }, cache: "no-store" });
-      if (!r.ok) throw new Error(r.status === 403 ? "limite de consultation GitHub atteinte, réessayez dans quelques minutes" : `GitHub a répondu ${r.status}`);
-      return r.json(); };
-    const branch = gh.branch || (await get(api)).default_branch;
-    const tree = await get(`${api}/git/trees/${encodeURIComponent(branch)}?recursive=1`);
-    const re = new RegExp(`(^|/)${CQ_NAME}/(.+)$`, "i");
-    const hits = (tree.tree || []).filter(t => t.type === "blob" && IMG_RE.test(t.path) && re.test(t.path));
-    // S'il existe plusieurs dossiers « Mur des croquis », on garde le moins profond (celui du site)
-    const depth = t => t.path.toLowerCase().indexOf(CQ_NAME.toLowerCase() + "/");
-    const best = Math.min(...hits.map(depth));
-    return hits.filter(t => depth(t) === best).map(t => {
-      const rel = t.path.match(re)[2], parts = rel.split("/"), name = parts.pop();
-      return { name, group: parts.join(" / "),
-        url: `https://raw.githubusercontent.com/${gh.owner}/${gh.repo}/${encodeURIComponent(branch)}/${t.path.split("/").map(encodeURIComponent).join("/")}` };
-    });
-  }
-  async function cqFromListing(path, group, depth) {
-    if (depth > 3) return [];
-    let html;
-    try { const r = await fetch(encodeURI(CQ_DIR + path), { cache: "no-store" }); if (!r.ok) return []; html = await r.text(); }
-    catch (err) { return []; }
-    const doc = new DOMParser().parseFromString(html, "text/html"), out = [];
-    for (const a of doc.querySelectorAll("a[href]")) {
-      const href = a.getAttribute("href");
-      if (!href || /^(\.\.|\/|\?|#|[a-z]+:)/i.test(href)) continue;
-      const nm = decodeURIComponent(href);
-      if (nm.endsWith("/")) out.push(...await cqFromListing(path + nm, (group ? group + " / " : "") + nm.slice(0, -1), depth + 1));
-      else if (IMG_RE.test(nm)) out.push({ name: nm, group, url: encodeURI(CQ_DIR + path + nm) });
-    }
-    return out;
-  }
-  async function cqLoad() {
-    cqState = "loading"; renderCroquis();
-    try {
-      const gh = cqRepo();
-      cqItems = (gh ? await cqFromGitHub(gh) : await cqFromListing("", "", 0)).sort(cqSort);
-      cqState = "ok";
-    } catch (err) { cqItems = []; cqState = "error"; cqError = err.message || "lecture impossible"; }
-    renderCroquis();
-  }
-  function renderCroquis() {
-    const all = cqItems;
-    $("#cq-help").hidden = all.length > 0 || cqState === "loading";
-    $("#cq-toolbar").hidden = !all.length;
-    const nG = new Set(all.map(c => c.group).filter(Boolean)).size;
-    $("#cq-source-status").textContent = cqState === "loading" ? "Lecture du dossier…"
-      : cqState === "error" ? `Dossier illisible : ${cqError}.`
-      : all.length ? `${all.length} croquis${nG ? ` répartis en ${nG + (all.some(c => !c.group) ? 1 : 0)} rubriques` : ""}.`
-      : "Aucune image dans le dossier pour l'instant.";
-    $("#cq-refresh").disabled = cqState === "loading";
-    const q = norm($("#cq-q").value || "");
-    const shown = all.map((c, k) => ({ ...c, k })).filter(c => !q || norm(cqTitle(c.name) + " " + c.group).includes(q));
-    $("#cq-count").textContent = `${shown.length} croquis affiché${shown.length > 1 ? "s" : ""}`;
-    const groups = new Map();
-    shown.forEach(c => { if (!groups.has(c.group)) groups.set(c.group, []); groups.get(c.group).push(c); });
-    $("#cq-groups").innerHTML = [...groups].map(([g, list]) => `
-      ${groups.size > 1 || g ? `<h2 class="cq-h2">${esc(g || "Divers")} <span class="g-sub">(${list.length})</span></h2>` : ""}
-      <ul class="cq-grid">${list.map(c => `<li><button type="button" class="cq-card" data-cq="${c.k}">
-        <img src="${c.url}" alt="${esc(cqTitle(c.name))}" loading="lazy"><span>${esc(cqTitle(c.name))}</span></button></li>`).join("")}</ul>`).join("")
-      || (all.length ? `<p class="g-sub">Aucun croquis ne correspond au filtre.</p>` : "");
-  }
-  $("#cq-q").addEventListener("input", renderCroquis);
-  $("#cq-refresh").addEventListener("click", cqLoad);
-  cqLoad();
-  const lb = $("#lightbox");
-  let lbIdx = -1;
-  const lbList = () => cqItems;
-  function lbShow(k) {
-    const list = lbList(); if (!list.length) return;
-    lbIdx = (k + list.length) % list.length; const c = list[lbIdx];
-    $("#lb-img").src = c.url; $("#lb-img").alt = cqTitle(c.name);
-    $("#lb-cap").textContent = (c.group ? c.group + " — " : "") + cqTitle(c.name) + `  (${lbIdx + 1}/${list.length})`;
-    lb.hidden = false;
-  }
-  $("#cq-groups").addEventListener("click", e => {
-    const b = e.target.closest("[data-cq]"); if (!b) return;
-    lbShow(+b.dataset.cq); $("#lb-close").focus();
-  });
-  const closeLb = () => { lb.hidden = true; };
-  $("#lb-close").addEventListener("click", closeLb);
-  $("#lb-prev").addEventListener("click", e => { e.stopPropagation(); lbShow(lbIdx - 1); });
-  $("#lb-next").addEventListener("click", e => { e.stopPropagation(); lbShow(lbIdx + 1); });
-  lb.addEventListener("click", e => { if (e.target === lb) closeLb(); });
-  document.addEventListener("keydown", e => {
-    if (lb.hidden) return;
-    if (e.key === "Escape") closeLb();
-    else if (e.key === "ArrowLeft") lbShow(lbIdx - 1);
-    else if (e.key === "ArrowRight") lbShow(lbIdx + 1);
-  });
-
   /* ---------- Routing ---------- */
+  const VIEWS = ["bareme", "rapport", "dossier", "recueil", "biblio", "boite", "tuto"];
   function route() {
-    const [, view = "bareme", target] = (location.hash || "#/bareme").split("/");
-    const v = ["bareme", "rapport", "dossier", "recueil", "croquis"].includes(view) ? view : "bareme";
+    const [, view = "bareme", ...rest] = (location.hash || "#/bareme").split("/");
+    const v = VIEWS.includes(view) ? view : "bareme";
     $$(".view").forEach(el => el.hidden = el.id !== "view-" + v);
     $$(".tabs a").forEach(a => a.classList.toggle("is-on", a.dataset.tab === v));
+    document.title = (TITLES[v] ? TITLES[v] + " — " : "") + "Codex de la Garde";
     if (v === "bareme") {
+      const target = rest[0];
       if (target && INF.some(i => i.id === target)) {
         state.q = ""; $("#q").value = ""; state.cat = "all"; state.dom = "all"; domSel.value = "all";
         $$("#cat-chips .chip").forEach(c => c.classList.toggle("is-on", c.dataset.cat === "all"));
@@ -555,17 +387,17 @@
       } else renderBareme();
     }
     if (v === "dossier") renderDossier();
-    if (v === "croquis") renderCroquis();
-    if (v === "recueil") {
-      if (target && $("#q-lois").value) { $("#q-lois").value = ""; renderLois(); }
-      const el = target && ($("#art-" + target) || $("#sec-" + target) || $("#law-" + target));
-      $$("#toc a").forEach(a => a.classList.toggle("is-on", !!target && !a.classList.contains("toc-sub") && (target.startsWith(a.dataset.law) || (ART[target] && ART[target].law.id === a.dataset.law))));
-      if (el) {
-        setTimeout(() => { el.scrollIntoView({ block: "start" }); el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 1600); }, 80);
-      } else window.scrollTo(0, 0);
-    } else if (!target) window.scrollTo(0, 0);
+    const mod = K.views[v];
+    if (mod && mod.show) mod.show(rest);
+    if (v !== "recueil" && v !== "biblio" && !(v === "bareme" && rest[0])) window.scrollTo(0, 0);
+    if (K.views.recueil && v !== "recueil") K.views.recueil.hide && K.views.recueil.hide();
+    if (K.views.biblio && v !== "biblio") K.views.biblio.hide && K.views.biblio.hide();
   }
+  const TITLES = { bareme: "Barème", rapport: "Rapport", dossier: "Dossier", recueil: "Recueil des lois", biblio: "Bibliothèque impériale", boite: "Boîte à idées", tuto: "Tutoriel" };
   window.addEventListener("hashchange", route);
 
-  renderToc(); renderLois(); renderDossier(); route();
+  renderDossier();
+  K.ready = true;
+  route();
+  if (K.views.tuto && K.views.tuto.invite) K.views.tuto.invite();
 })();
