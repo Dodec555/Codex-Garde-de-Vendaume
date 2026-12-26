@@ -1072,6 +1072,1072 @@ window.IMPERIAL = [
     ]
   },
   {
+    "id": "cji",
+    "court": "CJI",
+    "titre": "Corpus Juriscivilis Imperialis",
+    "color": "#6a2f2a",
+    "aliases": [
+      "CJI",
+      "Corpus Juriscivilis Imperialis"
+    ],
+    "shelf": "codex",
+    "source": "CORPUS JURISCIVILIS IMPERIALIS.pdf",
+    "pages": 8,
+    "resume": "Code Pénal Impérial",
+    "articles": [
+      {
+        "n": "intro",
+        "num": "Préambule",
+        "titre": "",
+        "paras": [
+          "Par l’autorité de l’Empereur de Tamriel, Seigneur de Cyrodiil et Souverain de l’ensemble des territoires impériaux, sur avis du Conseil des Anciens et de la Chancellerie Impériale : qu’il soit connu dans toutes les provinces, tous les comtés, toutes les cités et tous les territoires soumis à la juridiction impériale que le présent Corpus Juriscivilis constitue le code pénal de référence de l’Empire.",
+          "Le présent Code s’applique à l’ensemble des citoyens, résidents, voyageurs, passants et sujets se trouvant sur les terres relevant de l’autorité impériale.",
+          "Les provinces, comtés, châtelleries et autres autorités locales demeurent libres de promulguer des lois, ordonnances et règlements supplémentaires conformément à leurs coutumes et prérogatives, sous réserve du respect des présentes dispositions. Aucune coutume locale, ordonnance provinciale, loi de fief, privilège personnel ou décision d’une autorité subordonnée ne saurait prévaloir sur les dispositions du présent Code, sauf lorsque celui-ci accorde expressément un pouvoir discrétionnaire ou une compétence particulière aux autorités locales. L’ignorance de ces lois ne saurait constituer un moyen de défense devant aucun tribunal de l’Empire."
+        ],
+        "page": 1,
+        "kind": "intro"
+      },
+      {
+        "n": "principes",
+        "num": "Principes généraux",
+        "titre": "",
+        "paras": [
+          "Constitution d’une infraction",
+          "Une infraction est constituée lorsque trois éléments sont réunis",
+          {
+            "li": "élément légal : l’acte est interdit par la loi"
+          },
+          {
+            "li": "élément matériel : l’acte a été commis ou tenté"
+          },
+          {
+            "li": "élément moral : la personne avait l’intention de commettre l’acte"
+          },
+          "Classification des infractions",
+          "Les infractions sont classées en trois catégories selon leur gravité :",
+          {
+            "li": "Contraventions : Infractions mineures. Amende simple ou travaux légers. Jusqu’à 100 septims."
+          },
+          {
+            "li": "Délits : Infractions de gravité moyenne. Amende élevée ou travaux forcés. Jusqu’à 500 septims."
+          },
+          {
+            "li": "Crimes : Infractions les plus graves. Amende forte, emprisonnement ou peine de mort. Jusqu’à 1000 septims."
+          },
+          "Les amendes ne sont pas cumulables.",
+          "Des sanctions",
+          "Toute juridiction impériale habilitée peut, selon les circonstances et la gravité des faits, prononcer les sanctions suivantes :",
+          {
+            "li": "Une amende ;"
+          },
+          {
+            "li": "Des travaux forcés ;"
+          },
+          {
+            "li": "Une peine d'emprisonnement ;"
+          },
+          {
+            "li": "La saisie des biens ;"
+          },
+          {
+            "li": "La peine de mort, dans les cas prévus par le présent Code."
+          }
+        ],
+        "page": 2,
+        "kind": "intro"
+      },
+      {
+        "n": "1",
+        "num": "Art. 1",
+        "titre": "Usurpation d'identité [Contravention]",
+        "paras": [
+          "Le fait de se faire passer pour autrui afin d'obtenir un avantage ou d'échapper à ses obligations.",
+          "Sanction : devient un délit si il s’agit d’une usurpation d’une qualité noble ou d’une fonction officielle"
+        ],
+        "page": 3,
+        "chap": "TITRE I - CONTRAVENTIONS"
+      },
+      {
+        "n": "2",
+        "num": "Art. 2",
+        "titre": "Refus d'obtempérer [Contravention]",
+        "paras": [
+          "Le fait de se soustraire volontairement à un contrôle ou à une injonction d'un représentant de l'autorité publique.",
+          "Sanction : devient un délit si usage de violence, de magie ou de potions"
+        ],
+        "page": 3
+      },
+      {
+        "n": "3",
+        "num": "Art. 3",
+        "titre": "Atteinte à la paix de l’Empereur [Contravention]",
+        "paras": [
+          "Tout comportement perturbant la tranquillité ou la sécurité publique."
+        ],
+        "page": 3
+      },
+      {
+        "n": "4",
+        "num": "Art. 4",
+        "titre": "Intrusion [Contravention]",
+        "paras": [
+          "Constitue une intrusion le fait de s’introduire ou de se maintenir dans une propriété privée, sans y avoir été invité ni autorisé par le propriétaire ou son représentant légal",
+          "Sanction : devient un délit s’il s’agit d’une propriété publique (appartenant à l’Empire ou à une châtellenie)"
+        ],
+        "page": 3
+      },
+      {
+        "n": "5",
+        "num": "Art. 5",
+        "titre": "Violences et agressions [Délit]",
+        "paras": [
+          "Constituent des violences ou agressions tous actes portant atteinte à l’intégrité physique d’une personne et ayant entraîné des blessures, contusions, incapacités ou séquelles."
+        ],
+        "page": 4,
+        "chap": "TITRE II - DELITS"
+      },
+      {
+        "n": "6",
+        "num": "Art. 6",
+        "titre": "Vol, escroquerie [Délit]",
+        "paras": [
+          "Constitue un vol ou une escroquerie toute appropriation ou échange frauduleux d’un bien ou d’un service appartenant ou fourni par autrui.",
+          "Sanction : Devient un crime si l’objet volé ou le service indu à une valeur particulièrement élevée, ou s’il s’agit d’un objet sous licence."
+        ],
+        "page": 4
+      },
+      {
+        "n": "7",
+        "num": "Art. 7",
+        "titre": "Recel [Délit]",
+        "paras": [
+          "Constitue un recel le fait de transporter, détenir, commercialiser, transformer ou dissimuler un bien provenant d’une infraction, en ne pouvant ignorer raisonnablement son origine ou son statut illicite.",
+          "Sanction : Devient un crime si l’objet en question à une valeur particulièrement élevée, ou s’il s’agit d’un objet sous licence."
+        ],
+        "page": 4
+      },
+      {
+        "n": "8",
+        "num": "Art. 8",
+        "titre": "Circonstances aggravantes [Aggravation]",
+        "paras": [
+          "Les infractions prévues aux articles 5, 6 et 7 constituent un crime lorsqu’elles sont commises soit :",
+          {
+            "li": "À main armée ou avec usage de magie ;"
+          },
+          {
+            "li": "En réunion (deux personnes ou plus) ;"
+          },
+          {
+            "li": "À l’encontre d’un représentant de l’Empire (administrateur, légionnaire ou garde Local) dans l’exercice de ses fonctions."
+          },
+          {
+            "li": "En cas de mutilation"
+          }
+        ],
+        "page": 4
+      },
+      {
+        "n": "9",
+        "num": "Art. 9",
+        "titre": "Pratique de culte non autorisé [Délit]",
+        "paras": [
+          "Le fait de pratiquer, organiser ou promouvoir un culte, un rituel ou une croyance religieuse non reconnue par l’Empire est interdit sur le territoire Impérial.",
+          "Toutefois, certains cultes, y compris daedriques, peuvent faire l’objet d’une tolérance conditionnelle, dès lors que leur pratique ne porte atteinte ni à l’ordre public, ni à la sécurité des personnes, ni aux lois impériales.",
+          "Sont notamment tolérés les cultes dont les pratiques :",
+          {
+            "li": "N’impliquent aucune violence, contrainte ou atteinte à l’intégrité physique ou mentale d’autrui ;"
+          },
+          {
+            "li": "N’encouragent ni meurtre, ni sacrifice, ni crime, ni rébellion contre l’autorité impériale ;"
+          },
+          {
+            "li": "Ne font pas usage de magie interdite, coercitive ou de rituels occultes dangereux (notamment pactes de sang ou invocations instables) ;"
+          },
+          {
+            "li": "Ne troublent pas la paix publique ou ne provoquent pas de désordre manifeste."
+          },
+          "La simple possession d’objets, symboles ou reliques liés à un culte toléré ne constitue pas une infraction.",
+          "En revanche, toute pratique cultuelle, devient illicite et constitue un délit dès lors qu’elle contrevient aux conditions ci-dessus.",
+          "Sanction : Devient un crime si le culte est daedrique et qu’il ne respecte pas la tolérance conditionnelle"
+        ],
+        "page": 5
+      },
+      {
+        "n": "10",
+        "num": "Art. 10",
+        "titre": "Profanation [Délit]",
+        "paras": [
+          "Le fait de porter atteinte au caractère sacré d’un lieu, d’un objet, d’une sépulture, d’un office religieux ou d’une personne en raison de son appartenance religieuse",
+          "Sanction : Devient un crime si le motif est daedrique"
+        ],
+        "page": 6
+      },
+      {
+        "n": "11",
+        "num": "Art. 11",
+        "titre": "Usage de magie non autorisé [Délit]",
+        "paras": [
+          "Le fait d’user, de pratiquer ou de recourir à une forme de magie sans y être autorisé par les lois, règlements ou décrets impériaux en vigueur au au sein de la province. Sont notamment considérés comme relevant d’un usage non autorisé de la magie :",
+          {
+            "li": "Possession et utilisation de gemmes spirituelles noires, lorsqu’elles sont destinées à contenir ou exploiter l’âme d’un être conscient ;"
+          },
+          {
+            "li": "Capture de l’âme d’un individu dans une gemme spirituelle, qu’elle soit réalisée avant, pendant ou immédiatement après sa mort ;"
+          },
+          "Sanction : Devient un crime en cas d’usage dangereux, offensif, coercitif ou ayant causé un trouble grave à l’ordre public, des blessures ou des dommages matériels."
+        ],
+        "page": 6
+      },
+      {
+        "n": "12",
+        "num": "Art. 12",
+        "titre": "Meurtre [Crime]",
+        "paras": [
+          "Constitue un meurtre tout acte ayant entraîné la mort d’autrui.",
+          "Ne peuvent être qualifiés de meurtre les décès résultants :",
+          {
+            "li": "D’une guerre déclarée, d’une bataille légitime, d’une rébellion ;"
+          },
+          {
+            "li": "D’un usage légitime et proportionné de la force par les autorités ;"
+          },
+          {
+            "li": "D’une exécution judiciaire régulière ;"
+          },
+          {
+            "li": "D’une injonction impériale expresse."
+          },
+          {
+            "li": "D'un duel légal consenti"
+          }
+        ],
+        "page": 7,
+        "chap": "TITRE III — CRIMES"
+      },
+      {
+        "n": "13",
+        "num": "Art. 13",
+        "titre": "Assassinat [Crime]",
+        "paras": [
+          "Constitue un assassinat tout meurtre commis avec préméditation. La préméditation suppose une préparation et une réflexion préalable.",
+          "L’assassinat est puni plus sévèrement que le meurtre simple."
+        ],
+        "page": 7
+      },
+      {
+        "n": "14",
+        "num": "Art. 14",
+        "titre": "Torture, sequestration [Crime]",
+        "paras": [
+          "Constitue une séquestration le fait de retenir, détenir, conduire ou maintenr une personne contre son gré, sans base légale ni autorisation de l’autorité compétente.",
+          "Constitue un acte de torture tout acte de barbarie, mutilation, violence extrême ou souffrance délibérée infligé à une personne séquestrée."
+        ],
+        "page": 7
+      },
+      {
+        "n": "15",
+        "num": "Art. 15",
+        "titre": "Evasion [Crime]",
+        "paras": [
+          "Constitue une évasion le fait, pour une personne placée sous garde ou sous contrainte judiciaire, de se soustraire à la surveillance ou à la mesure qui lui est imposée."
+        ],
+        "page": 8
+      },
+      {
+        "n": "16",
+        "num": "Art. 16",
+        "titre": "Créatures profanes et abominations [Crime]",
+        "paras": [
+          "Est qualifiée de créature profane ou abomination toute entité dont la nature est issue, altérée ou corrompue par des forces daedriques, obscures ou contre-nature, notamment les vampires, les lycanthropes et toute créature assimilée.",
+          "Le fait, pour une telle créature, de se maintenir parmi les populations civiles constitue une menace pour l’ordre public et la sécurité de l’Empire."
+        ],
+        "page": 8
+      },
+      {
+        "n": "17",
+        "num": "Art. 17",
+        "titre": "Abus de pouvoir et corruption [Crime]",
+        "paras": [
+          "Le fait, pour toute personne investie d’une autorité publique, d’un pouvoir ou d’une fonction, d’en user de manière détournée, excessive ou illégitime à des fins personnelles, ou de solliciter, accepter ou offrir un avantage en vue d’influencer une décision, une action ou une omission relevant de ses fonctions."
+        ],
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "culte",
+    "court": "Culte",
+    "titre": "Constitution du Culte impérial",
+    "color": "#6e5a24",
+    "aliases": [
+      "Constitution du Culte impérial",
+      "Constitution du Culte"
+    ],
+    "shelf": "codex",
+    "source": "CONSTITUTION DU CULTE IMPÉRIAL DES HUIT DIVINS.pdf",
+    "pages": 36,
+    "resume": "Constitution du Culte impérial des Huit Divins",
+    "articles": [
+      {
+        "n": "intro",
+        "num": "Préambule",
+        "titre": "",
+        "paras": [
+          "Au nom des Huit Divins, et en mémoire de Sainte Alessia, qui brisa les chaînes de son peuple et établit, sous la protection des Divins, les fondements de la tradition religieuse impériale ;",
+          "Considérant qu’il appartient au Culte impérial de préserver, transmettre et défendre les enseignements des Huit Divins, de veiller à l’unité de leur culte et d’assurer leur service auprès du peuple de l’Empire ;",
+          "Considérant que chacun des Cultes consacrés aux Huit Divins doit conserver les traditions, les enseignements et les attributions qui lui sont propres, dans le respect de leur foi commune et de l’unité du Culte impérial ;",
+          "Considérant que cette unité exige la coopération des Cultes, l’établissement de règles communes et l’existence d’institutions capables de représenter et de gouverner le Culte impérial sans porter atteinte à l’autonomie de chacun d’eux ;",
+          "Considérant que le Culte impérial exerce librement son autorité spirituelle, dans le respect des lois de l’Empire, et reconnaît en l’Empereur le protecteur temporel de la foi et des institutions consacrées aux Huit Divins ;",
+          "Considérant qu’il convient d’établir une norme commune déterminant les principes, l’organisation, les institutions, les droits et les obligations du Culte impérial ainsi que les rapports entre les Cultes qui le composent ;",
+          "La présente Constitution est promulguée comme norme fondamentale du Culte impérial des Huit Divins. Elle garantit son unité, l’autonomie de ses Cultes et la continuité de leurs institutions, sous la protection des Huit Divins."
+        ],
+        "page": 1,
+        "kind": "intro"
+      },
+      {
+        "n": "1",
+        "num": "Art. 1",
+        "titre": "Des fondements du culte impérial des Huit Divins",
+        "paras": [
+          "Le Culte impérial des Huit Divins constitue l’institution religieuse réunissant les cultes voués aux Aedra reconnus comme Divins par Sainte Alessia lors de la Première Ère, ainsi que les cultes qui lui sont régulièrement rattachés conformément à la présente Constitution.",
+          "Il assure la transmission, la préservation et l’interprétation des enseignements des Huit Divins et veille à l’unité de leur culte."
+        ],
+        "page": 3,
+        "chap": "TITRE PRÉLIMINAIRE : DISPOSITIONS GÉNÉRALES DE LA CONSTITUTION"
+      },
+      {
+        "n": "2",
+        "num": "Art. 2",
+        "titre": "De la reconnaissance de la loi impériale",
+        "paras": [
+          "Le Culte impérial est soumis aux lois et décrets de l’Empire, dont il reconnaît la primauté. Les dispositions de la présente Constitution ont pour seul objet d’organiser l’exercice des compétences propres du Culte impérial dans le respect des lois impériales."
+        ],
+        "page": 3
+      },
+      {
+        "n": "3",
+        "num": "Art. 3",
+        "titre": "De l’autonomie du Culte impérial à l’égard des pouvoirs locaux",
+        "paras": [
+          "Le Culte impérial constitue une institution impériale autonome dans son organisation et son fonctionnement. Aucune autorité séculière locale ou provinciale ne peut nommer, révoquer ou diriger un membre du Culte impérial dans l’exercice de sa charge spirituelle."
+        ],
+        "page": 4
+      },
+      {
+        "n": "4",
+        "num": "Art. 4",
+        "titre": "Souveraineté spirituelle",
+        "paras": [
+          "Relèvent de la juridiction exclusive du Culte impérial les matières relatives à la foi, à la doctrine, aux sacrements et à la discipline du Culte impérial. Les autorités cléricales statuent souverainement en ces matières, sous réserve des compétences reconnues aux autorités impériales par les lois de l’Empire."
+        ],
+        "page": 4
+      },
+      {
+        "n": "5",
+        "num": "Art. 5",
+        "titre": "Révision de la Constitution",
+        "paras": [
+          "L’initiative de la révision de la Constitution appartient concurremment au Pontife du Culte impérial, aux Haut-Prêtres des Cultes individuels ou aux autorités impériales.",
+          "Le projet ou la proposition de révision doit être examiné dans un délai de deux semaines.",
+          "Le projet ou la proposition de révision est soumis au Conseil des Huit, qui se prononce après délibération. La révision est adoptée à la majorité des deux tiers des suffrages exprimés, sous réserve que le quorum requis soit atteint.",
+          "Une fois adoptée par le Culte impérial, elle doit être soumise à la Chancellerie impériale pour relecture afin d’être définitivement validée et publiée par l’Empire.",
+          "Aucune révision ne peut porter atteinte aux principes fondamentaux consacrés par le Préambule et le présent Titre."
+        ],
+        "page": 4
+      },
+      {
+        "n": "6",
+        "num": "Art. 6",
+        "titre": "Primauté du texte",
+        "paras": [
+          "La présente Constitution prévaut sur tout texte interne, décret du culte, coutume ou règlement qui lui serait contraire."
+        ],
+        "page": 5
+      },
+      {
+        "n": "101",
+        "num": "Art. 101",
+        "titre": "Des Divins reconnus par Sainte Alessia",
+        "paras": [
+          "Sont reconnus comme Divins du Culte impérial les huit Aedra établis comme tels par Sainte Alessia lors de la Première Ère.",
+          {
+            "li": "Akatosh : le Grand Dragon du temps, Premier parmi les Divins, Gardien de l’ordre naturel, Protecteur de l'Empire et Garant de sa légitimité éternelle."
+          },
+          {
+            "li": "Arkay : le Protecteur du cycle éternel de la naissance et de la mort, Gardien des portes de l’Aetherius et de la mort, Garant des enterrements et des rites funéraires, ainsi que du cycle des saisons."
+          },
+          {
+            "li": "Dibella : la Dame de la Beauté, Danseuse de la Passion, Protectrice des arts, de la sensualité et de l’amitié."
+          },
+          {
+            "li": "Julianos : le Sage, Gardien de la connaissance et de la logique, Régisseur du droit, de l'histoire et de la contradiction."
+          },
+          {
+            "li": "Kynareth : Celle qui souffle la vie, Gardienne des cieux et des vents, Mère des éléments, de l’orage, de la mer et des esprits invisibles de l'air, Protectrice des marins et des voyageurs."
+          },
+          {
+            "li": "Mara : la Douce Mère des mortels, Protectrice des mariages et des foyers, Gardienne de l'amour filial, de la fertilité, de la paix, de la compassion et de la famille."
+          },
+          {
+            "li": "Stendarr : l’Inébranlable, Défenseur de la Justice, de la tolérance et de la miséricorde, Protecteur de la Légion impériale, Détenteur de la juste autorité par la force et la clémence."
+          },
+          {
+            "li": "Zénithar : l’Honnête, le Protecteur de l’artisanat, du commerce, de la prospérité et de la communication, le Gardien du travail honnête et de sa reconnaissance."
+          }
+        ],
+        "page": 6,
+        "chap": "TITRE I : DES CULTES AU SEIN DU CULTE IMPÉRIAL"
+      },
+      {
+        "n": "102",
+        "num": "Art. 102",
+        "titre": "De la diversité des Cultes individuels",
+        "paras": [
+          "Chaque Divin du Culte impérial est représenté par un Culte individuel qui lui est consacré et qui jouit de l’autonomie dans son organisation, son fonctionnement, ses possessions et l’établissement de sa doctrine propre, dans le respect de la doctrine commune du Culte impérial.",
+          "Chaque Culte individuel a droit à la pleine participation au Culte impérial, indépendamment de sa taille, de son importance et de sa puissance temporelle.",
+          "Le Culte impérial est uni dans une même fidélité aux Huit Divins et dans leur commune reconnaissance."
+        ],
+        "page": 7
+      },
+      {
+        "n": "103",
+        "num": "Art. 103",
+        "titre": "De la reconnaissance des Cultes mineurs",
+        "paras": [
+          "Le Culte impérial reconnaît, aux côtés des Cultes individuels consacrés aux Huit Divins, l’existence de Cultes mineurs issus de la tradition religieuse impériale.",
+          "Peuvent seuls être reconnus comme Cultes mineurs ceux consacrés à la vénération de saints, de héros, de martyrs, de figures sacrées ou de puissances divines dont le culte procède de l’histoire, des traditions ou de la doctrine du Culte impérial, ou d’une tradition ancestrale reconnue comme ayant concouru à sa formation.",
+          "La reconnaissance d’un Culte mineur ne confère en aucun cas à l’objet de sa vénération la qualité de Divin et ne saurait porter atteinte à la primauté des Huit Divins reconnus par Sainte Alessia.",
+          "Ne peuvent être reconnus comme Cultes mineurs les cultes relevant exclusivement d’un panthéon étranger ou d’une tradition religieuse dépourvue de tout lien historique ou doctrinal avec la tradition religieuse impériale."
+        ],
+        "page": 7
+      },
+      {
+        "n": "104",
+        "num": "Art. 104",
+        "titre": "De l’interdiction du culte de Talos",
+        "paras": [
+          "Conformément aux dispositions du Traité de l’Or Blanc, la qualité de Divin autrefois reconnue à Talos est dénoncée par le Culte impérial. Celui-ci ne peut être reconnu comme Divin ni faire l’objet d’un Culte individuel.",
+          "Toute vénération, célébration, prière, cérémonie ou autres manifestations cultuelles rendues à Talos est interdite au sein du Culte impérial et de ses institutions."
+        ],
+        "page": 8
+      },
+      {
+        "n": "105",
+        "num": "Art. 105",
+        "titre": "De la tolérance des croyances étrangères",
+        "paras": [
+          "Conformément aux lois de l’Empire, le Culte impérial reconnaît la liberté des peuples et des individus de professer leurs croyances et d’exercer leurs cultes et pratiques religieuses, dès lors que ceux-ci ne contreviennent pas aux lois impériales.",
+          "Cette tolérance ne saurait emporter reconnaissance par le Culte impérial des divinités, doctrines ou traditions qui lui sont étrangères, ni leur conférer la qualité de Culte individuel ou de Culte mineur.",
+          "Des cérémonies communes avec les représentants d’un culte étranger peuvent exceptionnellement être autorisées, à leur demande ou à celle d’une autorité impériale, après examen et approbation du Conseil des Huit. Leur célébration ne saurait valoir reconnaissance doctrinale du culte, des divinités ou des croyances qui y sont associées."
+        ],
+        "page": 8
+      },
+      {
+        "n": "106",
+        "num": "Art. 106",
+        "titre": "De la condamnation des cultes contraires à la doctrine impériale",
+        "paras": [
+          "Le Culte impérial condamne la vénération des Princes Daedra et tient leurs cultes pour contraires à ses enseignements et à l’ordre établi par les Huit Divins.",
+          "Toutefois, lorsqu’un culte voué à une puissance daedrique ne porte atteinte ni aux lois de l’Empire, ni à l’ordre public, ni à l’intégrité de ses sujets, sa pratique peut être tolérée dans les conditions prévues par les lois impériales, sans que cette tolérance n’emporte reconnaissance, approbation ou légitimité doctrinale de la part du Culte impérial.",
+          "Sont en toute circonstance condamnés les cultes dont les doctrines ou les pratiques portent atteinte à l’ordre naturel de Nirn, à l’intégrité des mortels ou à la sûreté de l’Empire, ainsi que ceux voués à des êtres ayant, par leurs actes, attenté à l’existence, à l’intégrité ou à l’ordre de la création mortelle.",
+          "Le Conseil des Huit peut déterminer par décret, au regard de la doctrine du Culte impérial et sans préjudice des lois de l’Empire, les cultes et croyances faisant l’objet d’une condamnation ou d’une prohibition au sein du Culte impérial."
+        ],
+        "page": 9
+      },
+      {
+        "n": "107",
+        "num": "Art. 107",
+        "titre": "De la protection des Minotaures",
+        "paras": [
+          "Le Culte impérial reconnaît les Minotaures comme les descendants de Saint Morihaus, compagnon de Sainte Alessia, et leur accorde à ce titre une protection particulière.",
+          "Toute persécution, profanation ou violence commise à leur encontre en raison de leur ascendance sacrée est interdite.",
+          "Le Culte impérial veille au respect de leur héritage et peut solliciter l'intervention des autorités impériales ou locales lorsque leur protection l'exige."
+        ],
+        "page": 10
+      },
+      {
+        "n": "108",
+        "num": "Art. 108",
+        "titre": "Du blasphème envers les Huit Divins",
+        "paras": [
+          "Constitue un blasphème toute parole, déclaration ou manifestation publique ayant pour objet d'insulter, de dénigrer ou de renier ouvertement les Huit Divins, leur nature divine ou leur caractère sacré. Le Culte impérial interdit toute forme de blasphème envers les Huit Divins.",
+          "Les actes de blasphème commis publiquement peuvent être signalés aux autorités impériales ou locales compétentes, conformément aux lois de l'Empire."
+        ],
+        "page": 10
+      },
+      {
+        "n": "201",
+        "num": "Art. 201",
+        "titre": "Des attributions cultuelles réservées",
+        "paras": [
+          "Sont réservés à chaque Culte individuel les rites, sacrements et cérémonies qui, par leur nature ou leur objet, relèvent des attributs, domaines et enseignements propres au Divin auquel il est consacré. Leur célébration appartient en priorité aux membres dûment habilités de ce Culte.",
+          "En l’absence ou en cas d’indisponibilité d’un membre habilité du Culte individuel compétent, la célébration peut être assurée par un membre dûment habilité d’un autre Culte individuel, dans le respect des rites et prescriptions du Culte individuel compétent."
+        ],
+        "page": 11,
+        "chap": "TITRE II : DES ATTRIBUTIONS CULTUELLES ET DES SACREMENTS"
+      },
+      {
+        "n": "202",
+        "num": "Art. 202",
+        "titre": "Des attributions cultuelles partagées",
+        "paras": [
+          "Lorsque des rites, sacrements ou cérémonies relèvent des attributs, domaines ou enseignements de plusieurs Divins, leur célébration peut être assurée conjointement par les Cultes individuels concernés.",
+          "Chacun des Cultes participants conserve son autorité sur les actes relevant de ses propres attributions."
+        ],
+        "page": 11
+      },
+      {
+        "n": "203",
+        "num": "Art. 203",
+        "titre": "De la classification des célébrations cultuelles",
+        "paras": [
+          "Les rites, sacrements et cérémonies du Culte impérial sont classés, selon leur nature, leur importance spirituelle ou institutionnelle et les compétences requises pour leur accomplissement, en célébrations ordinaires et majeures.",
+          "Cette classification détermine les membres du clergé habilités à les accomplir ainsi que les conditions particulières auxquelles leur célébration peut être soumise."
+        ],
+        "page": 12
+      },
+      {
+        "n": "203-1",
+        "num": "Art. 203-1",
+        "titre": "Des célébrations ordinaires",
+        "paras": [
+          "Sont ordinaires les rites, sacrements et cérémonies relevant de l’exercice courant du culte et ne nécessitant pas l’intervention d’un membre consacré du clergé.",
+          "Leur accomplissement peut être confié aux Acolytes dans les conditions déterminées par leur Culte individuel ou leur Culte mineur."
+        ],
+        "page": 12
+      },
+      {
+        "n": "203-2",
+        "num": "Art. 203-2",
+        "titre": "Des célébrations majeures",
+        "paras": [
+          "Sont majeurs les rites, sacrements et cérémonies qui, en raison de leur nature, de leur importance spirituelle ou de leurs effets institutionnels, nécessitent l’intervention d’un membre du clergé habilité à les accomplir.",
+          "Leur accomplissement est réservé aux membres du clergé ayant reçu l’Ordination au sein de leur Culte individuel ou de leur Culte mineur."
+        ],
+        "page": 12
+      },
+      {
+        "n": "203-3",
+        "num": "Art. 203-3",
+        "titre": "De l’Ordination",
+        "paras": [
+          "L’Ordination est le sacrement selon lequel un Acolyte devient Prêtre, entraînant ainsi la reconnaissance de son statut au sein du Culte impérial.",
+          "L’Ordination se fait par le Haut-Prêtre du Culte individuel ou du Culte mineur auquel l’Acolyte est affilié dans les conditions définies en interne par son culte.",
+          "En cas d’absence ou d’empêchement, le Haut-Prêtre peut déléguer l’Ordination à un Prêtre de son Culte. En cas de vacance de la charge de Haut-Prêtre ou lorsqu’aucune délégation ne peut être donnée, l’Ordination est conférée par le Pontife du Culte impérial.",
+          "Nul ne peut être ordonné s’il n’a atteint l'âge de dix-huit ans.",
+          "Nul ne peut être ordonné s’il n’a pas un socle de connaissances nécessaire à l’enseignement de son Divin et des Huit.",
+          "Nul ne peut être ordonné s’il n’a pas juré fidélité aux Huit Divins."
+        ],
+        "page": 13
+      },
+      {
+        "n": "301",
+        "num": "Art. 301",
+        "titre": "Composition du Culte impérial",
+        "paras": [
+          "Sont membres du Culte impérial tous ceux qui ont été régulièrement admis au sein de l’un des Cultes individuels ou de l’un des Cultes mineurs reconnus, par la prestation du serment d’Acolyte ou par l’Ordination."
+        ],
+        "page": 14,
+        "chap": "TITRE III : DES PERSONNES COMPOSANT LE CULTE IMPÉRIAL"
+      },
+      {
+        "n": "302",
+        "num": "Art. 302",
+        "titre": "Composition des Cultes individuels",
+        "paras": [
+          "Chaque Culte individuel est composé de trois grades : Haut-Prêtre, Prêtre et Acolyte.",
+          "Chaque degré correspond à une étendue de pouvoirs et de responsabilités distincte.",
+          "Chaque Culte individuel ou Culte mineur peut établir une organisation interne complémentaire et instituer en son sein des grades, titres ou fonctions qui lui sont propres. Les pouvoirs et responsabilités qui leur sont attachés demeurent internes au Culte concerné et ne peuvent produire d’autorité à l’égard des autres Cultes individuels ou du Culte impérial dans son ensemble."
+        ],
+        "page": 14
+      },
+      {
+        "n": "302-1",
+        "num": "Art. 302-1",
+        "titre": "Le Haut-Prêtre",
+        "paras": [
+          "Le Haut-Prêtre est le représentant de son Culte individuel. Il en constitue la plus haute autorité spirituelle et veille à son organisation. Il ordonne les Prêtres et reçoit les Acolytes de son ressort. Il siège de droit au Conseil des Huit.",
+          "Il est désigné par son Culte individuel selon les modalités prévues par l’organisation de ce dernier. Toute nouvelle désignation est notifiée au Conseil des Huit."
+        ],
+        "page": 15
+      },
+      {
+        "n": "302-2",
+        "num": "Art. 302-2",
+        "titre": "Les Prêtres",
+        "paras": [
+          "Les Prêtres accomplissent les rites, sacrements et cérémonies relevant de leurs attributions, ils assurent l’entretien des lieux de culte et exécutent les missions qui leur sont confiées au sein de leur Culte individuel. Ils sont placés sous l’autorité du Haut-Prêtre de leur Culte.",
+          "Ils peuvent représenter leur Culte individuel en l’absence du Haut-Prêtre, selon les modalités prévues par son organisation interne. Tout Prêtre régulièrement ordonné est inscrit au registre tenu par son Culte individuel, lequel est communiqué au Conseil des Huit et tenu à sa disposition."
+        ],
+        "page": 15
+      },
+      {
+        "n": "302-3",
+        "num": "Art. 302-3",
+        "titre": "Les Acolytes",
+        "paras": [
+          "L’Acolyte est un membre du Culte impérial en formation qui reçoit l’enseignement nécessaire à l’exercice de ses fonctions et à sa préparation à l’Ordination.",
+          "Les Acolytes assistent les Prêtres dans l’exercice de leurs fonctions et peuvent accomplir seuls les célébrations ordinaires relevant de leurs attributions, dans les conditions fixées par leur Culte individuel. Ils ne peuvent accomplir seuls les célébrations majeures.",
+          "Les Acolytes sont inscrits au registre du Culte auquel ils se destinent lors de leur admission au Deuxième cycle. Cette inscription est communiquée sans délai au Conseil des Huit."
+        ],
+        "page": 15
+      },
+      {
+        "n": "303",
+        "num": "Art. 303",
+        "titre": "Des poursuites séculières liées à l’exercice d’une charge spirituelle",
+        "paras": [
+          "Lorsqu’un membre du Culte impérial est poursuivi pour des faits qu’il soutient avoir accomplis dans l’exercice de sa charge spirituelle, aucune juridiction séculière ne peut statuer sur l’affaire avant que la juridiction compétente ait été déterminée.",
+          "La juridiction compétente est déterminée selon deux modalités. Si les poursuites sont émises par une Châtellerie, la juridiction compétente est déterminée par un collège composé d’un représentant du Conseil des Huit, d’un représentant du Tribunal impérial et d’un représentant de l’autorité locale compétente. Si les poursuites sont émises par l’Empire, la juridiction compétente est déterminée par un collège composé d’un représentant du Conseil des Huit et de deux représentants du Tribunal impérial.",
+          "Le collège statue à la majorité de ses membres sans pouvoir se prononcer sur le fond de l’affaire."
+        ],
+        "page": 16
+      },
+      {
+        "n": "304",
+        "num": "Art. 304",
+        "titre": "De la responsabilité disciplinaire des membres du Culte impérial",
+        "paras": [
+          "Tout membre du Culte impérial répond des manquements commis dans l’exercice de ses fonctions ainsi que de toute violation des obligations attachées à son rang.",
+          "Ces manquements peuvent donner lieu à des sanctions disciplinaires selon qu’ils relèvent de la discipline interne d’un Culte individuel ou constituent un manquement grave."
+        ],
+        "page": 17
+      },
+      {
+        "n": "304-1",
+        "num": "Art. 304-1",
+        "titre": "Des manquements internes",
+        "paras": [
+          "Constitue un manquement interne toute violation des règles propres à un Culte individuel qui ne porte pas atteinte aux obligations communes des membres du Culte impérial."
+        ],
+        "page": 17
+      },
+      {
+        "n": "304-2",
+        "num": "Art. 304-2",
+        "titre": "Des manquements graves",
+        "paras": [
+          "Constitue un manquement grave toute violation grave des obligations communes aux membres du Culte impérial, ainsi que tout comportement portant atteinte au respect dû aux Huit Divins, à leur culte ou à leurs enseignements.",
+          "Constitue également un manquement grave l’adhésion ou la participation à un culte ou à une croyance contraire aux enseignements des Huit Divins, notamment lorsqu’il est voué à une puissance hostile à l’ordre qu’ils ont établi sur Nirn."
+        ],
+        "page": 17
+      },
+      {
+        "n": "305",
+        "num": "Art. 305",
+        "titre": "De l’exercice du pouvoir disciplinaire",
+        "paras": [
+          "Les manquements relatifs aux règles internes d’un Culte individuel relèvent du pouvoir disciplinaire de son Haut-Prêtre.",
+          "Les manquements graves portant atteinte aux enseignements des Huit Divins et aux devoirs fondamentaux d’un membre du Culte impérial relèvent du Conseil des Huit.",
+          "Le Conseil des Huit peut être saisi par le Pontife ou par le Haut-Prêtre du Culte individuel concerné."
+        ],
+        "page": 18
+      },
+      {
+        "n": "401",
+        "num": "Art. 401",
+        "titre": "Du cursus de formation",
+        "paras": [
+          "La formation des Acolytes préalable à l’Ordination est organisée en deux cycles successifs : un cycle commun au Culte impérial et un cycle propre au Culte auquel l’Acolyte se destine.",
+          "Tout Acolyte doit valider le Premier cycle avant d’accéder au Deuxième cycle, sauf dispense accordée dans les conditions prévues au présent article.",
+          "Un Acolyte disposant déjà des connaissances et compétences requises peut être dispensé du Premier cycle après avoir réussi un examen destiné à vérifier son aptitude à accéder directement au Deuxième cycle. Cet examen se déroule en présence du Haut-Prêtre du Culte individuel ou du Culte mineur auquel l’Acolyte se destine et du Pontife du Culte impérial."
+        ],
+        "page": 19,
+        "chap": "TITRE IV : DE LA FORMATION DES MEMBRES DU CULTE IMPÉRIAL"
+      },
+      {
+        "n": "402",
+        "num": "Art. 402",
+        "titre": "Du Premier cycle",
+        "paras": [
+          "Le Premier cycle est accompli au monastère de Bois de Chêne pour une durée de deux semaines. Il assure à tous les Acolytes une formation commune préalable à leur orientation vers un Culte individuel ou un",
+          "Culte mineur.",
+          "Durant ce cycle, les Acolytes portent une tenue commune, indépendamment du Culte auquel ils envisagent de se destiner.",
+          "Le Premier cycle s’achève par un examen destiné à vérifier l’acquisition des connaissances et compétences fondamentales. Sa réussite conditionne l’accès au Deuxième cycle."
+        ],
+        "page": 19
+      },
+      {
+        "n": "403",
+        "num": "Art. 403",
+        "titre": "Du Deuxième cycle",
+        "paras": [
+          "Le Deuxième cycle est accompli au sein du Culte individuel ou du Culte mineur auquel l’Acolyte se destine. Il assure à l’Acolyte une formation propre aux enseignements, aux rites et aux pratiques de ce Culte, selon la durée et les modalités déterminées par celui-ci.",
+          "Durant ce cycle, l’Acolyte porte la tenue propre au Culte individuel ou au Culte mineur auquel il se destine.",
+          "Le Deuxième cycle s’achève par l’Ordination de l’Acolyte lorsqu’il est reconnu apte à devenir Prêtre."
+        ],
+        "page": 20
+      },
+      {
+        "n": "501",
+        "num": "Art. 501",
+        "titre": "De la protection des biens et lieux sacrés",
+        "paras": [
+          "Les temples, chapelles, autels, reliques et autres biens consacrés au Culte impérial sont placés sous sa protection et ne peuvent faire l’objet d’une saisie, d’une confiscation ou d’une appropriation par une autorité séculière.",
+          "Leur administration et leur disposition relèvent des autorités cultuelles compétentes."
+        ],
+        "page": 21,
+        "chap": "TITRE V : DES BIENS ET RESSOURCES DU CULTE IMPÉRIAL"
+      },
+      {
+        "n": "502",
+        "num": "Art. 502",
+        "titre": "De l’exemption des biens et revenus cultuels",
+        "paras": [
+          "Les biens affectés à l’exercice du culte ainsi que les dons, la Dîme et les revenus destinés à son fonctionnement sont exempts de tout impôt ou taxe séculière.",
+          "L’autorité impériale compétente dispose d’un droit de contrôle limité à la vérification du caractère cultuel des biens et revenus bénéficiant de cette exemption. Ce contrôle ne peut porter sur l’administration des biens du Culte impérial."
+        ],
+        "page": 21
+      },
+      {
+        "n": "503",
+        "num": "Art. 503",
+        "titre": "De l’exemption personnelle des membres du clergé",
+        "paras": [
+          "Les membres du clergé sont exempts des taxes et contributions attachées à la citoyenneté ou à leur statut personnel.",
+          "Cette exemption ne s’étend pas aux impôts et taxes dus au titre de leurs biens, revenus ou activités étrangers à l’exercice de leurs fonctions cultuelles."
+        ],
+        "page": 21
+      },
+      {
+        "n": "504",
+        "num": "Art. 504",
+        "titre": "De la tenue cultuelle",
+        "paras": [
+          "Les tenues attribuées aux Prêtres et aux Acolytes pour l’exercice de leurs fonctions demeurent la propriété du Culte impérial ou du Culte qui les leur a attribuées et ne constituent pas des biens personnels.",
+          "En raison de leur caractère sacré, elles doivent être portées et conservées avec le respect qui leur est dû et ne peuvent être utilisées à des fins étrangères à leur destination.",
+          "Les Prêtres et les Acolytes sont tenus de porter leur tenue dans l’exercice de leurs fonctions et, autant que possible, en public, afin de permettre leur identification par la population."
+        ],
+        "page": 22
+      },
+      {
+        "n": "505",
+        "num": "Art. 505",
+        "titre": "Des activités économiques des membres du clergé",
+        "paras": [
+          "Les membres du clergé peuvent posséder des biens personnels et exercer une activité économique, sous réserve que celle-ci demeure accessoire à l’exercice de leurs fonctions cultuelles.",
+          "Ils ne peuvent exploiter ou diriger un commerce lorsque cette activité compromet l’exercice régulier de leurs fonctions au sein du Culte impérial."
+        ],
+        "page": 22
+      },
+      {
+        "n": "506",
+        "num": "Art. 506",
+        "titre": "Des amulettes consacrées",
+        "paras": [
+          "Le Culte impérial dispose du droit exclusif de consacrer et de commercialiser les amulettes sacrées des Huit Divins. La consécration de chacune d’elles relève du Culte individuel auquel elle se rapporte."
+        ],
+        "page": 22
+      },
+      {
+        "n": "507",
+        "num": "Art. 507",
+        "titre": "De l’héritage des biens",
+        "paras": [
+          "Au décès d’un membre du clergé ayant désigné un ou plusieurs héritiers par testament, la moitié de ses biens personnels revient au Culte individuel ou au Culte mineur auquel il appartenait, l’autre moitié revenant aux héritiers désignés.",
+          "En l’absence d’héritier désigné par testament, l’intégralité de ses biens personnels revient au Culte auquel il appartenait.",
+          "Toute disposition testamentaire contraire est nulle et non avenue.",
+          "constituent un fait isolé sur une période de sept jours.",
+          "Toute infraction isolée au cours de cette période est réputée éteinte et ne peut donner lieu à aucune action ultérieure, sauf si elle est suivie d'une nouvelle infraction de même nature durant cette période, auquel cas le noble peut être poursuivi.",
+          "Lorsqu'un noble est déclaré coupable d'une infraction commune, une amende doit toujours lui être proposée, sauf en cas de crime de sang."
+        ],
+        "page": 23
+      },
+      {
+        "n": "601",
+        "num": "Art. 601",
+        "titre": "Du Conseil des Huit",
+        "paras": [
+          "Le Conseil des Huit est l’organe délibérant et décisionnel du Culte impérial. Il exerce l’autorité commune aux Cultes individuels et veille à leur coopération.",
+          "Il établit les règles communes au Culte impérial et statue sur les affaires qui, par leur nature ou leur portée, dépassent les attributions propres d’un Culte individuel."
+        ],
+        "page": 24,
+        "chap": "TITRE VI : DU GOUVERNEMENT DU CULTE IMPÉRIAL"
+      },
+      {
+        "n": "602",
+        "num": "Art. 602",
+        "titre": "De la composition du Conseil des Huit",
+        "paras": [
+          "Siègent de droit au Conseil des Huit les Hauts-Prêtres des Cultes individuels consacrés aux Huit Divins, chacun au titre du Culte qu’il représente.",
+          "Un siège permanent est également attribué à la représentation des Cultes mineurs. Il appartient au Haut-Prêtre du Culte mineur disposant de la plus forte représentation sur le territoire impérial. Le Culte mineur appelé à occuper ce siège est reconnu par décret du Conseil des Huit.",
+          "Le Pontife du Culte impérial préside le Conseil des Huit et assure le bon déroulement de ses débats.",
+          "Le Conseil des Huit peut également accueillir des membres observateurs, lesquels participent à ses travaux sans disposer du droit de vote."
+        ],
+        "page": 24
+      },
+      {
+        "n": "603",
+        "num": "Art. 603",
+        "titre": "Du quorum et des règles de vote",
+        "paras": [
+          "Disposent du droit de vote au Conseil des Huit les Hauts-Prêtres des Cultes individuels ainsi que le Haut-Prêtre du Culte mineur titulaire du siège permanent.",
+          "Le Conseil des Huit ne peut valablement délibérer qu’en présence d’au moins cinq membres disposant du droit de vote.",
+          "Les décisions sont adoptées à la majorité simple des suffrages exprimés, sauf majorité particulière prévue par la présente Constitution.",
+          "En cas d’égalité des voix, un nouveau débat est ouvert avant qu’il soit procédé à un second vote. Si l’égalité persiste, le Pontife du Culte impérial tranche la question."
+        ],
+        "page": 25
+      },
+      {
+        "n": "604",
+        "num": "Art. 604",
+        "titre": "De la convocation du Conseil des Huit",
+        "paras": [
+          "Le Conseil des Huit est convoqué par le Pontife du Culte impérial aussi souvent que les affaires du Culte impérial l’exigent et au moins une fois par mois.",
+          "Tout membre disposant du droit de vote peut demander la convocation du Conseil. Lorsque cette demande est soutenue par au moins trois membres votants supplémentaires, le Pontife est tenu de convoquer le Conseil des Huit dans un délai de sept jours.",
+          "À défaut de convocation dans ce délai, les membres à l’origine de la demande peuvent eux-mêmes convoquer le Conseil des Huit, qui siège alors valablement sans le Pontife sous réserve du respect du quorum."
+        ],
+        "page": 25
+      },
+      {
+        "n": "605",
+        "num": "Art. 605",
+        "titre": "De la représentation des Hauts-Prêtres",
+        "paras": [
+          "En cas d’absence ou d’empêchement, un Haut-Prêtre peut désigner parmi les Prêtres de son Culte individuel ou de son Culte mineur un représentant chargé de siéger en son nom au Conseil des Huit.",
+          "Cette délégation doit être établie avant la séance et portée à la connaissance du Pontife du Culte impérial.",
+          "Pour la durée de la délégation, le représentant dispose au Conseil des Huit des mêmes droits de délibération et de vote que le Haut-Prêtre qu’il représente."
+        ],
+        "page": 26
+      },
+      {
+        "n": "606",
+        "num": "Art. 606",
+        "titre": "Des membres observateurs",
+        "paras": [
+          "Le Conseil des Huit peut autoriser la participation à ses séances de membres observateurs lorsque leur présence présente un intérêt pour les affaires soumises à délibération.",
+          "Leur admission est décidée à la majorité simple des suffrages exprimés. Les membres observateurs peuvent prendre part aux débats, mais ne disposent d’aucun droit de vote et ne sont pas pris en compte dans le calcul du quorum.",
+          "Chaque Ordre militaire religieux reconnu peut désigner un représentant qui siège de droit au Conseil des Huit en qualité de membre observateur."
+        ],
+        "page": 26
+      },
+      {
+        "n": "607",
+        "num": "Art. 607",
+        "titre": "Du Pontife du Culte impérial",
+        "paras": [
+          "Le Pontife est le représentant du Culte impérial et le garant de son unité. Il représente publiquement l’ensemble du culte auprès des autorités impériales, des autorités locales et de la population.",
+          "Il préside le Conseil des Huit, veille au respect de la présente Constitution et à l’exécution des décisions prises par le Conseil. Il peut prendre part aux débats et donner son avis sur toute affaire soumise au Conseil.",
+          "Il ne dispose d’aucune autorité doctrinale sur les Cultes individuels dans les matières relevant de leurs attributions propres."
+        ],
+        "page": 26
+      },
+      {
+        "n": "608",
+        "num": "Art. 608",
+        "titre": "De l’élection du Pontife",
+        "paras": [
+          "Le Pontife du Culte impérial est élu par le Conseil des Huit parmi les membres du Culte impérial.",
+          "Son élection requiert la majorité des deux tiers des suffrages exprimés. Lors de son entrée en fonction, le Pontife renonce à toute autre charge exercée au sein du Culte impérial. Sa nomination ne met pas fin à son appartenance au Culte dont il est issu."
+        ],
+        "page": 27
+      },
+      {
+        "n": "609",
+        "num": "Art. 609",
+        "titre": "De la durée du mandat du Pontife",
+        "paras": [
+          "Le Pontife exerce sa charge pour une durée indéterminée.",
+          "Après un mois d’exercice, le Conseil des Huit peut décider de procéder à une nouvelle élection du Pontife. Cette décision requiert la présentation d’au moins une candidature alternative et est adoptée à la majorité des deux tiers des suffrages exprimés."
+        ],
+        "page": 27
+      },
+      {
+        "n": "610",
+        "num": "Art. 610",
+        "titre": "De la vacance de la charge de Pontife",
+        "paras": [
+          "La charge de Pontife devient vacante en cas de décès, de renonciation, de destitution ou d’incapacité définitive de son titulaire.",
+          "En cas de vacance, le Conseil des Huit se réunit dans un délai de quinze jours afin de procéder à l’élection d’un nouveau Pontife.",
+          "Durant la vacance, les fonctions de Pontife sont exercées par le Régent. À défaut de Régent, elles sont exercées par le Haut-Prêtre le plus ancien en fonction jusqu’à l’élection du nouveau Pontife."
+        ],
+        "page": 27
+      },
+      {
+        "n": "611",
+        "num": "Art. 611",
+        "titre": "Du Régent",
+        "paras": [
+          "Le Pontife peut désigner parmi les membres du Culte impérial un Régent chargé d’assurer sa suppléance en cas d’absence ou d’empêchement temporaire.",
+          "Le Régent exerce les fonctions de Pontife jusqu’au retour de celui-ci ou, en cas de vacance de la charge, jusqu’à l’élection de son successeur.",
+          "La désignation du Régent prend fin par décision du Pontife, par renonciation du Régent ou à l’entrée en fonction d’un nouveau Pontife."
+        ],
+        "page": 28
+      },
+      {
+        "n": "612",
+        "num": "Art. 612",
+        "titre": "De la renonciation du Pontife",
+        "paras": [
+          "Le Pontife peut librement renoncer à sa charge. Sa renonciation doit être déclarée devant le Conseil des Huit et ne peut être soumise à aucune condition.",
+          "La renonciation prend effet dès sa déclaration et entraîne la vacance de la charge. Le Régent exerce dès lors les fonctions de Pontife jusqu’à l’élection de son successeur."
+        ],
+        "page": 28
+      },
+      {
+        "n": "613",
+        "num": "Art. 613",
+        "titre": "De la destitution du Pontife ou du Régent",
+        "paras": [
+          "Le Conseil des Huit peut prononcer la destitution du Pontife ou du Régent en cas de manquement grave, d’incapacité manifeste à exercer sa charge ou de violation grave de la présente Constitution.",
+          "La destitution requiert la représentation de l’ensemble des Cultes individuels au Conseil des Huit et l’approbation des deux tiers des membres disposant du droit de vote.",
+          "Le Pontife ou le Régent doit être entendu par le Conseil avant que celui-ci ne se prononce sur sa destitution. Il dispose du droit de présenter sa défense."
+        ],
+        "page": 28
+      },
+      {
+        "n": "701",
+        "num": "Art. 701",
+        "titre": "Du Scribe du Culte impérial",
+        "paras": [
+          "Le Scribe est chargé de la rédaction, de l’enregistrement et de la conservation des actes officiels du Culte impérial. Il rédige les procès-verbaux du Conseil des Huit, consigne ses décisions et assure la gestion des correspondances adressées au Conseil des Huit.",
+          "La charge de Scribe ne confère aucune autorité spirituelle ou hiérarchique sur les Cultes ou leurs membres.",
+          "La charge de Scribe est ouverte à tout Prêtre du Culte impérial. Le Scribe est désigné par le Conseil des Huit à la majorité absolue de ses membres."
+        ],
+        "page": 30,
+        "chap": "TITRE VII : DES POSTES SPÉCIFIQUES AU SEIN DU CULTE IMPÉRIAL"
+      },
+      {
+        "n": "702",
+        "num": "Art. 702",
+        "titre": "Du Trésorier du Culte impérial",
+        "paras": [
+          "Le Trésorier est chargé de l’administration des finances et des ressources communes du Culte impérial. Il assure la collecte de la Dîme et sa répartition entre les Cultes selon les décisions du Conseil des Huit.",
+          "Il rend compte de la gestion des finances communes au Conseil des Huit et assure les relations nécessaires avec l’Intendance impériale en matière financière.",
+          "La charge de Trésorier ne confère aucune autorité spirituelle ou hiérarchique sur les Cultes ou leurs membres.",
+          "La charge de Trésorier est ouverte à tout Prêtre du Culte impérial. Le Trésorier est désigné par le Conseil des Huit à la majorité absolue de ses membres."
+        ],
+        "page": 30
+      },
+      {
+        "n": "703",
+        "num": "Art. 703",
+        "titre": "Du Diplomate du Culte impérial",
+        "paras": [
+          "En cas de crise affectant les relations entre le Culte impérial et les autorités séculières, le Conseil des Huit peut désigner un Diplomate chargé de représenter le Culte impérial et de conduire les échanges nécessaires à la résolution de la crise.",
+          "Le Diplomate peut exercer une mission de médiation auprès des autorités concernées et rend compte au Conseil des Huit de l’exercice de sa mission.",
+          "La fonction de Diplomate est ouverte à tout Prêtre n’exerçant pas les fonctions de Prêtre de Cour ou de Prêtre de Châtellerie. Sa désignation est décidée par le Conseil des Huit à la majorité absolue de ses membres. La fonction prend fin lorsque le Conseil des Huit constate la résolution de la crise ou décide qu’elle n’est plus nécessaire.",
+          "Elle ne confère aucune autorité spirituelle ou hiérarchique sur les Cultes ou leurs membres."
+        ],
+        "page": 31
+      },
+      {
+        "n": "704",
+        "num": "Art. 704",
+        "titre": "Des Aumôniers du Culte impérial",
+        "paras": [
+          "Les Aumôniers du Culte impérial sont des Prêtres chargés d’exercer leur ministère auprès de la Légion impériale ou de toute autre organisation militaire reconnue et d’assurer l’accompagnement spirituel de leurs membres.",
+          "Ils accomplissent auprès de l’organisation à laquelle ils sont affectés les rites, sacrements et cérémonies relevant de leurs attributions et assurent le lien entre celle-ci et le Culte impérial.",
+          "Chaque Aumônier est désigné par le Conseil des Huit à la majorité absolue de ses membres, avec l’accord du représentant de l’organisation concernée."
+        ],
+        "page": 31
+      },
+      {
+        "n": "705",
+        "num": "Art. 705",
+        "titre": "Des Prêtres de Châtellerie",
+        "paras": [
+          "Chaque châtellerie peut être pourvue d’un Prêtre de Châtellerie, chargé d’assurer le lien entre le Culte impérial et la population locale. Il recueille les préoccupations relatives à la vie religieuse de la châtellerie et les porte à la connaissance du Conseil des Huit.",
+          "La charge est ouverte à tout Prêtre du Culte impérial. Le Prêtre de Châtellerie est désigné par le Conseil des Huit à la majorité absolue de ses membres.",
+          "Il peut librement renoncer à sa charge, qui demeure vacante jusqu’à une nouvelle désignation."
+        ],
+        "page": 32
+      },
+      {
+        "n": "706",
+        "num": "Art. 706",
+        "titre": "Des Prêtres de la Cour",
+        "paras": [
+          "Chaque Jarl peut accueillir auprès de sa cour un ou plusieurs Prêtres de Cour, dont le nombre est laissé à sa discrétion. Ceux-ci conseillent la cour sur les questions religieuses et morales et assurent auprès d’elle l’exercice du culte.",
+          "Ils assurent le lien entre la cour et le Culte impérial et observent un devoir de neutralité à l’égard des affaires politiques. Ils informent le Conseil des Huit de toute affaire religieuse grave portée à leur connaissance dans l’exercice de leur charge.",
+          "La charge est ouverte à tout Prêtre du Culte impérial. Les Prêtres de Cour sont désignés par le Conseil des Huit à la majorité absolue de ses membres, avec l’accord du Jarl concerné. Ils peuvent librement renoncer à leur charge."
+        ],
+        "page": 32
+      },
+      {
+        "n": "801",
+        "num": "Art. 801",
+        "titre": "De la nature des Ordres militaires religieux",
+        "paras": [
+          "Les Ordres militaires religieux sont des organisations armées à caractère religieux rattachées à un Culte reconnu par le Culte impérial et placées sous l’autorité spirituelle de ce Culte. Ils accomplissent les missions religieuses et militaires correspondant à leur vocation."
+        ],
+        "page": 34,
+        "chap": "TITRE VIII : DES ORDRES MILITAIRES RELIGIEUX"
+      },
+      {
+        "n": "802",
+        "num": "Art. 802",
+        "titre": "Du cadre légal des Ordres militaires religieux",
+        "paras": [
+          "Le Culte impérial reconnaît le Décret impérial portant reconnaissance et encadrement des Ordres Militaires Religieux comme fondement légal des droits, prérogatives et obligations des Ordres militaires religieux à l’égard des autorités séculières.",
+          "Les Ordres militaires religieux reconnus par le Culte impérial sont tenus d’en respecter les dispositions."
+        ],
+        "page": 34
+      },
+      {
+        "n": "803",
+        "num": "Art. 803",
+        "titre": "De la reconnaissance des Ordres militaires religieux",
+        "paras": [
+          "Un Ordre militaire religieux est reconnu par décision du Conseil des Huit, après accord du Haut-Prêtre du Culte auquel il est rattaché.",
+          "La reconnaissance est prononcée à la majorité simple des suffrages exprimés. Elle place l’Ordre sous l’autorité du Culte impérial et du Culte auquel il est rattaché."
+        ],
+        "page": 34
+      },
+      {
+        "n": "804",
+        "num": "Art. 804",
+        "titre": "Du statut particulier des Vigiles de Stendarr",
+        "paras": [
+          "Les Vigiles de Stendarr sont soumis à l’autorité conjointe de leur Gardien et du Haut-Prêtre de Stendarr en Cyrodiil et ne relèvent pas des dispositions du présent titre applicables aux Ordres militaires religieux."
+        ],
+        "page": 35
+      },
+      {
+        "n": "805",
+        "num": "Art. 805",
+        "titre": "De l’autonomie des Ordres",
+        "paras": [
+          "Chaque Ordre militaire religieux dispose d’une pleine autonomie dans son organisation et son fonctionnement internes. Il détermine librement sa hiérarchie, ses règles et les modalités d’admission de ses membres.",
+          "Cette autonomie s’exerce sous la supervision du Haut-Prêtre du Culte auquel l’Ordre est rattaché, qui veille au respect de ses enseignements et de ses principes."
+        ],
+        "page": 35
+      },
+      {
+        "n": "806",
+        "num": "Art. 806",
+        "titre": "De la discipline au sein des Ordres",
+        "paras": [
+          "Chaque Ordre militaire religieux exerce librement le pouvoir disciplinaire sur ses membres selon ses règles propres, sous la supervision du Haut-Prêtre du Culte auquel il est rattaché.",
+          "Les manquements reprochés au chef d’un Ordre relèvent du Conseil des Huit, convoqué à cet effet par le Pontife du Culte impérial. Le chef de l’Ordre doit être entendu avant que le Conseil ne se prononce."
+        ],
+        "page": 35
+      },
+      {
+        "n": "807",
+        "num": "Art. 807",
+        "titre": "Des armures consacrées des Ordres militaires religieux",
+        "paras": [
+          "Les armures consacrées attribuées aux membres d’un Ordre militaire religieux pour l’exercice de leurs fonctions demeurent la propriété du Culte auquel l’Ordre est rattaché et ne constituent pas des biens personnels.",
+          "En raison de leur caractère sacré, elles doivent être portées et conservées avec le respect qui leur est dû et ne peuvent être utilisées à des fins étrangères à leur destination."
+        ],
+        "page": 36
+      },
+      {
+        "n": "808",
+        "num": "Art. 808",
+        "titre": "Des Chevaliers paladins",
+        "paras": [
+          "Les Ordres militaires religieux peuvent prévoir dans leur organisation interne l’élévation de certains de leurs membres à la qualité de Chevalier paladin. Cette qualité n’est pas obligatoire au sein d’un Ordre.",
+          "Le Chevalier paladin est adoubé par le Pontife du Culte impérial, sur proposition de l’Ordre auquel il appartient.",
+          "L’adoubement est accompli conformément aux dispositions impériales régissant la qualité de Chevalier paladin."
+        ],
+        "page": 36
+      }
+    ]
+  },
+  {
     "id": "jarls",
     "court": "Jarls",
     "titre": "Élection des Jarls de Bordeciel",
@@ -3542,29 +4608,145 @@ window.IMPERIAL = [
     ]
   },
   {
-    "id": "cji",
-    "court": "CJI",
-    "titre": "Corpus Juriscivilis Imperialis",
+    "id": "maritime",
+    "court": "Circulation maritime",
+    "titre": "Circulation maritime en Bordeciel",
+    "color": "#24525c",
     "aliases": [
-      "CJI",
-      "Corpus Juriscivilis Imperialis"
+      "Décret sur la circulation maritime"
     ],
-    "shelf": "references",
-    "color": "#564d40",
-    "articles": [],
-    "resume": "Ce document est cité dans le recueil, mais aucun PDF correspondant ne figure dans le fonds."
-  },
-  {
-    "id": "culte",
-    "court": "Culte",
-    "titre": "Constitution du Culte impérial",
-    "aliases": [
-      "Constitution du Culte"
-    ],
-    "shelf": "references",
-    "color": "#564d40",
-    "articles": [],
-    "resume": "Ce document est cité dans le recueil, mais aucun PDF correspondant ne figure dans le fonds."
+    "shelf": "decrets",
+    "source": "Décret impérial relatif à la régulation de circulation maritime.pdf",
+    "pages": 8,
+    "resume": "Décret sur la régulation de la circulation maritime de Bordeciel",
+    "articles": [
+      {
+        "n": "intro",
+        "num": "Préambule",
+        "titre": "",
+        "paras": [
+          "« La maîtrise des mers n’a pas pour vocation d’entraver les échanges, mais de garantir la sécurité des voies maritimes et la souveraineté impériale sur les eaux de Bordeciel. » — Amiral impérial Valerios.",
+          "Le présent décret relatif à la réglementation de la circulation maritime dans les eaux de Bordeciel, adopté et signé par le Conseil des Anciens, entre en vigueur dès sa ratification, au cours de la quatrième ère. Ses dispositions sont applicables à l’ensemble des ports, côtes, voies navigables et eaux territoriales relevant de l’autorité impériale en Bordeciel."
+        ],
+        "page": 1,
+        "kind": "intro"
+      },
+      {
+        "n": "1",
+        "num": "Art. 1",
+        "titre": "Relatif aux embarcations",
+        "paras": [
+          "Aux fins de la présente réglementation portuaire, seules deux catégories d’embarcations sont reconnues : les barques et les drakkars. Ces deux catégories sont juridiquement considérées comme des navires, quelle que soit leur taille ou leur fonction.",
+          "Les barques désignent les embarcations de petite taille, principalement destinées au transport de personnes, de marchandises en quantité limitée ou à la navigation côtière. Elles sont soumises aux mêmes obligations d’enregistrement et d’autorisation portuaire que tout autre navire.",
+          "Les drakkars désignent les navires de grande taille, traditionnellement destinés à la navigation maritime, au transport de marchandises, au déplacement de groupes de personnes ou aux expéditions. Leur entrée et leur sortie des ports sont soumises aux mêmes obligations administratives que celles applicables aux barques.",
+          "Aucune distinction ne sera faite entre ces deux catégories quant à leur statut juridique au regard de la réglementation portuaire. Toute barque ou tout drakkar sera considéré comme un navire et devra, à ce titre, faire l’objet d’un enregistrement individuel auprès de la Capitainerie ou de l'autorité compétente. Tout capitaine sera tenu de déclarer la catégorie de son embarcation lors de son enregistrement."
+        ],
+        "page": 2
+      },
+      {
+        "n": "2",
+        "num": "Art. 2",
+        "titre": "Relatif aux registres portuaires",
+        "paras": [
+          "Il est institué un Registre portuaire commun, partagé entre les trois Châtelleries de Solitude, Aubétoile et Vendeaume et l’Empire. Ce registre constitue le document officiel de référence pour l'ensemble des activités portuaires relevant de ces juridictions. Seules les Châtelleries nommées et l’Empire sont habilitées à détenir, administrer et tenir à jour ce registre. Aucune autre juridiction ne pourra prétendre à un droit de consultation administrative, de modification ou de gestion de celui-ci sans autorisation expresse des autorités compétentes.",
+          "Le Registre portuaire devra obligatoirement recenser l'ensemble des navires enregistrés dans les trois ports pour seulement les drakkars. Pour chaque drakkars, devront notamment figurer :",
+          {
+            "li": "L'identité de son capitaine ;"
+          },
+          {
+            "li": "Le nom du navire ;"
+          },
+          {
+            "li": "Les noms des membres d’équipages au maximum de 6 ;"
+          },
+          {
+            "li": "La date de son enregistrement ;"
+          },
+          {
+            "li": "Les autorisations d'entrée, de séjour et de sortie délivrées ;"
+          },
+          {
+            "li": "L'historique des mouvements portuaires, dans la mesure où ceux-ci sont consignés."
+          },
+          "Toute inscription, modification ou radiation du registre devra être effectuée par une autorité portuaire dûment habilitée par les autorités compétentes..",
+          "Le registre étant commun aux trois ports et à l’Empire, tout navire enregistré auprès de l'une de ces juridictions sera réputé inscrit auprès des autres. Il ne sera donc pas nécessaire de procéder à un nouvel enregistrement lors d'un déplacement entre Solitude, Aubétoile et Vendeaume, sous réserve que son autorisation demeure valide et que les autorités portuaires puissent en vérifier l'inscription.",
+          "Les trois Châtelleries et l’Empire seront tenues d'assurer la transmission et l'actualisation régulières des informations consignées, afin de garantir l'unité, la fiabilité et la continuité du registre.",
+          "Toute falsification, omission volontaire ou modification non autorisée des informations consignées dans le Registre portuaire pourra faire l'objet de sanctions prononcées par les autorités compétentes."
+        ],
+        "page": 3
+      },
+      {
+        "n": "3",
+        "num": "Art. 3",
+        "titre": "Relatif aux débarquements",
+        "paras": [
+          "Tout capitaine souhaitant faire entrer ou sortir un navire d’un port relevant d’une Châtellerie devra préalablement se présenter auprès de la Cour ou de la Capitainerie du port concerné ou de la Garde, afin de faire enregistrer son identité, ses qualifications maritimes ainsi que chaque embarcation placée sous sa responsabilité.",
+          "Chaque navire devra faire l’objet d’une reconnaissance et d’un enregistrement distincts. Le capitaine sera notamment tenu de présenter tout document attestant de ses compétences maritimes, lorsque ceux-ci seront requis.",
+          "À l’issue de cette procédure, une autorisation officielle et écrite lui sera délivrée, lui conférant le droit d’entrer dans le port, d’y séjourner et d’en repartir avec l’embarcation concernée.",
+          "Cette autorisation sera nominative et exclusivement valable pour le navire enregistré. Elle devra être présentée à toute réquisition d’un garde portuaire ou de toute autre autorité compétente chargée de la surveillance et du contrôle des installations portuaires.",
+          "Aucun navire ne pourra prétendre à un droit d’accès, de séjour ou de sortie sans avoir préalablement obtenu cette habilitation.",
+          "Tout capitaine sera tenu de veiller au stationnement de son navire dans les emplacements prévus à cet effet ou désignés par les autorités portuaires. Il devra notamment s'assurer que son embarcation ne gêne ni ne bloque la circulation des autres navires, les manœuvres d'accostage et de départ, ainsi que l'accès aux installations portuaires. Les autorités compétentes pourront exiger le déplacement de tout navire dont le stationnement entraverait la bonne circulation au sein du port."
+        ],
+        "page": 4
+      },
+      {
+        "n": "4",
+        "num": "Art. 4",
+        "titre": "Relatif aux fouilles",
+        "paras": [
+          "La Garde est habilitée à procéder à la fouille des personnes entrant, séjournant ou circulant au sein des installations portuaires relevant de sa juridiction, sous réserve de disposer d'un motif légitime et raisonnable justifiant une telle intervention.",
+          "Ces fouilles ne pourront être effectuées de manière arbitraire ou systématique. Elles devront notamment être justifiées par des soupçons raisonnables de transport d'objets illicites, d'armes dissimulées, de marchandises interdites, de biens volés ou de tout élément susceptible de constituer une menace pour la sécurité du port, de ses installations ou des personnes qui s'y trouvent.",
+          "La Garde pourra également procéder à une fouille lorsqu'un comportement suspect, un signalement ou des éléments circonstanciés laisseront raisonnablement présumer la commission d'une infraction ou la préparation d'un acte portant atteinte à l'ordre public.",
+          "Toute fouille devra être menée avec mesure et discernement, dans le respect de la dignité des personnes concernées. Son étendue devra demeurer proportionnée à la nature des soupçons ayant motivé l'intervention.",
+          "En cas de découverte d'un objet prohibé ou d'un élément constituant une infraction, la Garde sera habilitée à procéder à sa confiscation et à prendre les mesures nécessaires, conformément aux lois et règlements en vigueur."
+        ],
+        "page": 5
+      },
+      {
+        "n": "5",
+        "num": "Art. 5",
+        "titre": "Relatif à l’usage du cor",
+        "paras": [
+          "Dans les différents ports et à ses abords, le cor est réservé aux situations d’urgence. Nul ne peut en sonner pour annoncer une arrivée ou un départ, pour saluer ou pour attirer l’attention sans motif d’urgence. Tout manquement constitue une contravention passible d’une amende."
+        ],
+        "page": 6
+      },
+      {
+        "n": "6",
+        "num": "Art. 6",
+        "titre": "Relatif au Domaine Aldmeri",
+        "paras": [
+          "Par dérogation aux dispositions du présent article, les représentants officiels, dignitaires et membres du personnel diplomatique relevant du Domaine Aldmeri bénéficient d'une exemption de fouille au sein des installations portuaires.",
+          "Cette exemption ne saurait toutefois constituer une immunité absolue en cas de menace avérée pour la sécurité du port ou de ses occupants. En pareille circonstance, toute mesure de contrôle devra faire l'objet d'une concertation préalable avec les représentants compétents du Domaine Aldmeri, dans le respect des usages diplomatiques et des accords en vigueur."
+        ],
+        "page": 6
+      },
+      {
+        "n": "7",
+        "num": "Art. 7",
+        "titre": "Relatif aux réquisitions",
+        "paras": [
+          "Dans le cadre de circonstances exceptionnelles, les Châtelleries ainsi que l'autorité impériale sont habilitées à procéder à la réquisition de tout navire enregistré auprès des autorités portuaires.",
+          "Cette prérogative ne pourra être exercée que pour des motifs d'intérêt public ou de nécessité impérieuse, notamment en cas de conflit armé, de mobilisation militaire, de menace pesant sur le territoire, de nécessité de ravitaillement, de transport de troupes ou de marchandises essentielles, ou encore lors d'une opération de secours.",
+          "Toute réquisition devra faire l'objet d'un ordre officiel émanant de la Châtellerie compétente ou d'une autorité impériale dûment habilitée. Cet ordre devra préciser les motifs de la réquisition, l'identité du propriétaire ou du capitaine concerné, ainsi que la nature et la durée prévisionnelle de la mise à disposition du navire",
+          "Le capitaine et ou propriétaire du navire seront tenus de se conformer à toute réquisition légalement prononcée. Ils devront remettre leur embarcation aux autorités désignées et ne pourront entraver son utilisation ou son transfert.",
+          "Sauf en cas d'urgence militaire ou de nécessité immédiate, une indemnisation pourra être accordée au propriétaire pour la durée de l'immobilisation ou de l'utilisation de son navire. Les éventuels dommages occasionnés durant la réquisition pourront également faire l'objet d'une compensation, selon les modalités fixées par l'autorité ayant ordonné celle-ci.",
+          "À l'issue de la réquisition, le navire devra être restitué à son propriétaire ou à son capitaine légitime, sauf décision contraire dûment justifiée par les circonstances.",
+          "Aucune réquisition ne pourra être prononcée à des fins personnelles ou dans le seul intérêt particulier d'un dignitaire. Elle devra impérativement répondre à une nécessité relevant de l'intérêt de la Châtellerie ou de l'Empire."
+        ],
+        "page": 7
+      },
+      {
+        "n": "8",
+        "num": "Art. 8",
+        "titre": "Relatif à l'entrée en vigueur du décret",
+        "paras": [
+          "Le présent décret entre en vigueur à compter de sa ratification.",
+          "L’administration impériale de province et les châtelleries, sont tenus d'assurer l'application pleine et entière du présent décret dans leurs territoires respectifs."
+        ],
+        "page": 8
+      }
+    ]
   },
   {
     "id": "succ",

@@ -444,7 +444,7 @@
   const SHELVES = {
     recueil: { h1: "Recueil des lois d'Estemarche", lede: "Deux livres distincts : le Grand Codex, texte de loi complet, et la fiche de poche du garde, simple aide-mémoire. Ouvrez un livre et tournez les pages.",
       rows: () => [{ label: "Textes d'Estemarche", books: [BOOKS.codex, BOOKS.fiche] }] },
-    biblio: { h1: "Bibliothèque impériale", lede: "Ouvrez l’un des 17 ouvrages ou recherchez un article par numéro, par titre ou par mot-clé.",
+    biblio: { h1: "Bibliothèque impériale", lede: "Ouvrez l’un des 20 ouvrages ou recherchez un article par numéro, par titre ou par mot-clé.",
       rows: () => [{ label: "Codex de l'Empire", books: IMP.filter(b => b.shelf === "codex").map(b => bookFor("biblio", b.id)) },
                    { label: "Décrets impériaux", books: IMP.filter(b => b.shelf === "decrets").map(b => bookFor("biblio", b.id)) }] }
   };

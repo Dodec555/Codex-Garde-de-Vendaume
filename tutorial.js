@@ -32,7 +32,7 @@
               "Le sommaire permet d'aller directement à un titre ou à un article. La recherche du livre liste les articles qui contiennent vos mots.",
               "Cliquez sur une référence comme « CPIr, Art. 7-1 » pour ouvrir l’article. Si le PDF manque, une notice le signale."] },
     { id: "biblio", titre: "Bibliothèque impériale", lien: ["#/biblio", "Ouvrir la bibliothèque"],
-      texte: ["Les deux étagères réunissent quatre codes et treize décrets. Essayez « CPIr 7-1 » ou « crédibilité des témoins » dans la recherche.",
+      texte: ["Les deux étagères réunissent six textes fondamentaux et quatorze décrets. Essayez « CPIr 7-1 » ou « crédibilité des témoins » dans la recherche.",
               "Le sommaire indique la page d’origine de chaque article dans le PDF. La pagination du livre s’adapte à votre écran.",
               "Deux textes sur les recherches archéologiques ont été fournis. Le lien sous le livre ouvre l’article correspondant dans l’autre version."] },
     { id: "boite", titre: "Boîte à idées anonyme", lien: ["#/boite", "Ouvrir la boîte"],
